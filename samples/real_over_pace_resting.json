@@ -1,0 +1,23 @@
+{
+  "state": {
+    "now": "2026-06-11T12:00:00Z",
+    "account_email": "jules@dataflowadvisory.com",
+    "machines": [
+      {"name": "Jules-MacBook-Pro.local", "burn_4h_tokens": 9000000}
+    ],
+    "burn_4h": {"total_tokens": 9000000, "cost_usd": 22.5, "calls": 40},
+    "target_bucket": "all_models",
+    "weekly_utilization_pct": 78.0,
+    "pace": {"x_pct": 50.0, "b_pct": 78.0, "gate_allowing": false},
+    "waste": {
+      "projected_unused_pct": 0.0,
+      "reason": "on_track_to_cap",
+      "hours_elapsed_in_week": 84.0,
+      "current_utilization_pct": 78.0,
+      "weekly_resets_at": "2026-06-15T20:00:00Z"
+    },
+    "quota_reported_at": "2026-06-11T11:55:00Z",
+    "steady_target_4h": 3000000
+  },
+  "context": {}
+}

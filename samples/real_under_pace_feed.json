@@ -1,0 +1,24 @@
+{
+  "state": {
+    "now": "2026-06-11T12:00:00Z",
+    "account_email": "tom@example.com",
+    "machines": [
+      {"name": "Tom-MBP.local", "burn_4h_tokens": 1500000},
+      {"name": "hetzner-cx22-srv", "burn_4h_tokens": 0}
+    ],
+    "burn_4h": {"total_tokens": 1500000, "cost_usd": 4.21, "calls": 12},
+    "target_bucket": "sonnet",
+    "weekly_utilization_pct": 30.0,
+    "pace": {"x_pct": 50.0, "b_pct": 30.0, "gate_allowing": true},
+    "waste": {
+      "projected_unused_pct": 60.0,
+      "reason": "high_waste_projected",
+      "hours_elapsed_in_week": 84.0,
+      "current_utilization_pct": 30.0,
+      "weekly_resets_at": "2026-06-15T20:00:00Z"
+    },
+    "quota_reported_at": "2026-06-11T11:58:00Z",
+    "steady_target_4h": 5000000
+  },
+  "context": {"stale_after_secs": 3600}
+}

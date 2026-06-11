@@ -1,0 +1,15 @@
+{
+  "state": {
+    "now": "2026-06-11T12:00:00Z",
+    "account_email": "legacy+92:00:08:05:b6:82@unlinked.local",
+    "machines": [],
+    "burn_4h": {"total_tokens": 0, "cost_usd": 0.0, "calls": 0},
+    "target_bucket": "all_models",
+    "weekly_utilization_pct": null,
+    "pace": null,
+    "waste": null,
+    "quota_reported_at": null,
+    "steady_target_4h": null
+  },
+  "context": {}
+}

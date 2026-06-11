@@ -1,0 +1,23 @@
+{
+  "state": {
+    "now": "2026-06-11T12:00:00Z",
+    "account_email": "ruth@example.com",
+    "machines": [
+      {"name": "Ruth-iMac.local", "burn_4h_tokens": 200000}
+    ],
+    "burn_4h": {"total_tokens": 200000, "cost_usd": 0.6, "calls": 3},
+    "target_bucket": "sonnet",
+    "weekly_utilization_pct": 74.0,
+    "pace": {"x_pct": 50.0, "b_pct": 74.0, "gate_allowing": false},
+    "waste": {
+      "projected_unused_pct": 10.0,
+      "reason": "on_track_to_cap",
+      "hours_elapsed_in_week": 84.0,
+      "current_utilization_pct": 74.0,
+      "weekly_resets_at": "2026-06-15T20:00:00Z"
+    },
+    "quota_reported_at": "2026-06-10T09:00:00Z",
+    "steady_target_4h": 2000000
+  },
+  "context": {"stale_after_secs": 3600}
+}

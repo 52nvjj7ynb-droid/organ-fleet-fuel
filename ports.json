@@ -1,0 +1,41 @@
+{
+  "inputs": [
+    {"name": "now", "type": "string", "required": false},
+    {"name": "account_email", "type": "string", "required": true},
+    {"name": "machines", "type": "array", "required": false},
+    {"name": "burn_4h", "type": "object", "required": false},
+    {"name": "target_bucket", "type": "string", "required": false},
+    {"name": "weekly_utilization_pct", "type": "number", "required": false},
+    {"name": "pace", "type": "object", "required": false},
+    {"name": "waste", "type": "object", "required": false},
+    {"name": "quota_reported_at", "type": "string", "required": false},
+    {"name": "steady_target_4h", "type": "integer", "required": false}
+  ],
+  "outputs": [
+    {"name": "is_real", "type": "boolean"},
+    {"name": "account_email", "type": "string"},
+    {"name": "box_types", "type": "array"},
+    {"name": "machine_count", "type": "integer"},
+    {"name": "live_boxes", "type": "integer"},
+    {"name": "burn_4h_tokens", "type": "integer"},
+    {"name": "burn_4h_usd", "type": "number"},
+    {"name": "burn_4h_calls", "type": "integer"},
+    {"name": "target_bucket", "type": "string"},
+    {"name": "weekly_utilization_pct", "type": "number"},
+    {"name": "pace_position", "type": "string"},
+    {"name": "pace_week_elapsed_pct", "type": "number"},
+    {"name": "pace_bucket_pct", "type": "number"},
+    {"name": "pace_delta", "type": "number"},
+    {"name": "gate_allowing_claims", "type": "boolean"},
+    {"name": "trustworthy", "type": "boolean"},
+    {"name": "freshness_state", "type": "string"},
+    {"name": "quota_reported_at_iso", "type": "string"},
+    {"name": "waste_projected_unused_pct", "type": "number"},
+    {"name": "waste_reason", "type": "string"},
+    {"name": "steady_target_4h", "type": "integer"},
+    {"name": "runs_out_iso", "type": "string"},
+    {"name": "runs_out_before_reset", "type": "boolean"},
+    {"name": "capacity_returns_at_iso", "type": "string"},
+    {"name": "recommendation", "type": "string"}
+  ]
+}
